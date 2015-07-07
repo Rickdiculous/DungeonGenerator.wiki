@@ -1,5 +1,5 @@
 To add:
-1. Procedurally generate dungeons\n
+1. Procedurally generate dungeons</n>
 2. manually generate dungeons
 3. have configuration settings for procedural
 4. Display dungeon on a java gui
